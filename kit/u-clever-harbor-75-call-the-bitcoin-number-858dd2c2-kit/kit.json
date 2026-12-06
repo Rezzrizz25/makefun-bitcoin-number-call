@@ -1,0 +1,53 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-clever-harbor-75-call-the-bitcoin-number-858dd2c2",
+  "phase": "dev",
+  "bundle_sha256": "c255ac4cac627baab2ed65297f87aa4f12ca9d786b416ab3e8e3201ad5a87fb9",
+  "dataset_sha256": null,
+  "harness_version": "harness@0187b158acf17fdffd5627610bb280c17f9dc7878704877a6fe8c6339f977ac9 node v26.13.1",
+  "scorer_version": "scorer@32d66e947e1eb88e06d381a3976086df9b712277e9573321d790cc60a89b6358 program@49e164c1bcda970b1d451c8e371f5fe6c2f1b7dd483219cc1745c0493c9784e3",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "628d16e5e68855d65c69caffc3ad103170d4afc663259ea04b1938b0c83aae4d",
+      "size": 82015
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "1f57703193551644649c191b31ad73d36ee69619b8d878152f58db2f2bf54cb3",
+      "size": 18470718
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "6fe43a25c739f5dce2729dddac0998e85818d96cfba8f94dd1472d3f19464301",
+      "size": 28366
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "a3f533f0a637d7bf9971b8ea696553308e7dbcaa1fb88e416d423a70bd89afc9",
+      "size": 22365
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "bfc544a9faee4d58fe7bec69c0ebab3dcb91c437a86036030631f55e4777768c",
+      "size": 22365
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "0bcd44f1324f1af791c3da382484426a95a15a441fcc1a24fd684c804e255723",
+      "size": 3464792
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "54db2efb04be003f151b92955012503e206a108108ab8e3ba8da45710eb6a167",
+      "size": 85
+    }
+  ]
+}

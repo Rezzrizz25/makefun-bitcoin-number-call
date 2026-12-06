@@ -1,0 +1,22 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 200 OK
+Date: Sun, 06 Dec 2026 01:35:22 GMT
+Content-Type: application/gzip
+alt-svc: h3=":443"; ma=86400
+CF-RAY: a6578db67c588900-LAX
+cache-control: no-store, no-transform
+content-disposition: attachment; filename="u-clever-harbor-75-call-the-bitcoin-number-858dd2c2-kit.tar.gz"
+etag: "6a88b1efa8ef78cd17aef15a12a65d27fe1868f3fd93d04cbd0f6fbda1779e6f"
+Vary: accept-encoding
+Strict-Transport-Security: max-age=15552000
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-kit-sha256: 6a88b1efa8ef78cd17aef15a12a65d27fe1868f3fd93d04cbd0f6fbda1779e6f
+x-kit-tarball-sha256: 35be88fbecda19b838ef628eec19a49ca16057a0d6cabc82649983ef403f80e5
+x-makefun-kit-served-cli: 1f57703193551644649c191b31ad73d36ee69619b8d878152f58db2f2bf54cb3
+x-makefun-kit-served-level: 129
+cf-cache-status: BYPASS
+server: cloudflare
+Content-Length: 8742280
+
